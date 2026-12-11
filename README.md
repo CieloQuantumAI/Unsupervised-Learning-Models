@@ -111,5 +111,4 @@ For genuine unsupervised customer segmentation on this CSV, a natural next step 
 - Convert the scripts to notebooks
 
 ## License
-
-No license file is currently included in this repository. Add one (for example MIT or Apache-2.0) to clarify reuse terms.
+ Apache-2.0
